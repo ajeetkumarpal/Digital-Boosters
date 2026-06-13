@@ -1,0 +1,5 @@
+wp-content/ai1wm-backups/
+wp-content/uploads/
+wp-config.php
+node_modules/
+vendor/
